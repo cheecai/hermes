@@ -14,8 +14,11 @@ SNAPSHOT=$(mktemp)
 git -c core.quotepath=false ls-files --cached --others --exclude-standard | sort > "$SNAPSHOT"
 
 # Baseline = files in the last backup commit (HEAD). Robust: no side-car state file.
+# Override with HERMES_BACKUP_BASE=<ref> to report against an older backup.
+# core.quotepath=false on BOTH sides, else CJK filenames mismatch and look added+removed.
+BASE_REF="${HERMES_BACKUP_BASE:-HEAD}"
 PREV=$(mktemp)
-git ls-tree -r --name-only HEAD 2>/dev/null | sort > "$PREV" || true
+git -c core.quotepath=false ls-tree -r --name-only "$BASE_REF" 2>/dev/null | sort > "$PREV" || true
 
 ADDED=$(comm -23 "$SNAPSHOT" "$PREV" | grep -v '^$' || true)
 REMOVED=$(comm -13 "$SNAPSHOT" "$PREV" | grep -v '^$' || true)
