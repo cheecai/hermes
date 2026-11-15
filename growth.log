@@ -1,43 +1,65 @@
-# Growth Log — 2026-05-06 20:12 UTC
+# Growth Log — 2026-11-15 22:02 HKT
 
-## Skills Snapshot (92 total)
+## + Files Added (62)
+  ahead_of_the_curve_ellis.pdf
+  ai_hot_topics_may_2025.md
+  cambridge-econ-interview/A-面试题库-Question-Bank.md
+  cambridge-econ-interview/A-面试题库-Question-Bank.pdf
+  cambridge-econ-interview/B-答题思路-Model-Answers.md
+  cambridge-econ-interview/B-答题思路-Model-Answers.pdf
+  cambridge-econ-interview/C-数学概率练习-Maths-Problems.md
+  cambridge-econ-interview/C-数学概率练习-Maths-Problems.pdf
+  cambridge-econ-interview/D-补充题库-Supplementary.md
+  cambridge-econ-interview/D-补充题库-Supplementary.pdf
+  cambridge-econ-interview/E-补充题库答案-Answers.md
+  cambridge-econ-interview/E-补充题库答案-Answers.pdf
+  cambridge-econ-interview/F-Personal-Statement-指南.md
+  cambridge-econ-interview/F-Personal-Statement-指南.pdf
+  cambridge-econ-interview/G-TMUA-2022-P1-精解.md
+  cambridge-econ-interview/G-TMUA-2022-P1-精解.pdf
+  cambridge-econ-interview/macro_radar.db
+  .gitignore
+  hermes_conversation_20260517_102335.json
+  hft/coder/explore_data.py
+  hft/coder/features.py
+  hft/coder/pipeline.py
+  hft/coder/T4_done.txt
+  hft/coder/train.py
+  hft/quant/paper_digest.cached_2026-07-23.md
+  hft/quant/paper_digest.cached_2026-07-25.md
+  hft/quant/paper_digest.cached_2026-08-05.md
+  hft/quant/paper_digest.cached_2026-08-08.md
+  hft/quant/paper_digest.cached_2026-09-15.md
+  hft/quant/paper_digest.cached_2026-09-16.md
+  hft/quant/paper_digest.empty_2026-08-08_attempt1.md
+  hft/quant/paper_digest.empty_2026-09-14_attempt1.md
+  hft/quant/paper_digest.empty_2026-09-15_attempt2.md
+  hft/quant/paper_digest.empty_2026-09-16_attempt1.md
+  hft/quant/paper_digest.empty_2026-09-16_attempt2.md
+  hft/quant/paper_digest.failed.md
+  hft/quant/paper_digest.md
+  hft/quant/T1_microstructure.md
+  hft/quant/T2_signal_literature.md
+  hft/quant/T3_feature_design.md
+  … plus 22 more
 
-All skill SKILL.md files backed up from ~/.hermes/skills/:
-
-- airtable, apple-notes, apple-reminders, architecture-diagram, arxiv
-- ascii-art, ascii-video, audiocraft, axolotl
-- baoyu-comic, baoyu-infographic, blogwatcher, brainstorming
-- codebase-inspection, codex, comfyui, creative-ideation
-- debugging-hermes-tui-commands, defuddle, design-md, dogfood
-- dspy, excalidraw, filesystem-context, findmy
-- gif-search, github-auth, github-code-review, github-issues
-- github-pr-workflow, github-repo-management, godmode
-- google-workspace, heartmula, hermes-agent, hermes-agent-skill-authoring
-- himalaya, hk-markets, huggingface-hub, humanizer
-- imessage, jupyter-live-kernel, kanban-orchestrator, kanban-worker
-- linear, llama-cpp, llm-wiki, lm-evaluation-harness
-- manim-video, maps, minecraft-modpack-server, nano-pdf
-- native-mcp, node-inspect-debugger, notion, obliteratus
-- obsidian, ocr-and-documents, opencode, openhue
-- outlines, p5js, pixel-art, plan, planning-with-files
-- pokemon-player, polymarket, popular-web-designs, powerpoint
-- pretext, python-debugpy, requesting-code-review
-- research-paper-writing, segment-anything, sketch, songsee
-- songwriting-and-ai-music, spike, spotify, subagent-driven-development
-- systematic-debugging, test-driven-development, touchdesigner-mcp
-- trl-fine-tuning, unsloth, vllm, webhook-subscriptions
-- weights-and-biases, writing-plans, xurl, youtube-content, yuanbao
+## Skills
+  92 skills tracked
 
 ## Cron Jobs
-
-- macro_collect: 50 7,16 * * * | last: ok
-- macro_morning_brief: 0 0 * * * | last: error (provider typo: minimaxi-cn)
-- macro_evening_brief: 0 9 * * * | last: ok
-- macro_weekly_report: 0 10 * * 1 | last: never
-- hermes_weekly_backup: 0 22 * * 0 | last: never (new — first run 2026-05-10)
+  - workspace_diff_backup: Daily 21:00 Asia/Hong_Kong | active
+  - macro_collect: 07:50 & 16:50 daily | ok
+  - macro_morning_brief: 00:00 daily | error
+  - macro_evening_brief: 09:00 daily | ok
+  - macro_weekly_report: 10:00 every Monday
+  (5 jobs)
 
 ## Memory
+  memory.md: 41 lines
+  user-profile.md: 20 lines
 
-- Full memory snapshot: 12 entries, 60% used (1,333/2,200 chars)
-- User profile: Cheecai, Asia/Hong_Kong, concise, practical
-- GitHub auth: cheecai, token scopes: read:org, repo, workflow
+## Edited (tracked)
+   M growth.log
+   M growth.log.last
+   M scripts/hermes_backup.sh
+
