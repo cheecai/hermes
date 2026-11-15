@@ -1,0 +1,43 @@
+# --- Hermes backup scope ---
+# This repo backs up memory, skills, configs and cron jobs — not data/workspaces.
+
+# Large data workspaces (multi-GB)
+china_futures_hft/
+hit_signals/
+hft/data/
+hft/papers/
+hft/*/output/
+hft/*/cache/
+books/
+
+# Data & model artifacts
+*.parquet
+*.arrow
+*.feather
+*.zip
+*.tar.gz
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.h5
+*.npy
+*.npz
+
+# Media
+*.mp4
+*.mov
+*.mkv
+*.wav
+
+# Secrets
+*.env
+.env*
+secrets/
+configs/*.key
+
+# Runtime noise
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

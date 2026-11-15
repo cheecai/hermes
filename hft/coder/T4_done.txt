@@ -1,0 +1,1 @@
+T4完成：explore_data.py（可运行，3天数据探索）、features.py（7个特征函数骨架）、pipeline.py（遍历日期目录+时间窗口聚合+特征计算+输出parquet）均已输出到 ~/hermes/hft/coder/
