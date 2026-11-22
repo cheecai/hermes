@@ -17,6 +17,7 @@ cambridge-econ-interview/G-TMUA-2022-P1-精解.pdf
 cambridge-econ-interview/macro_radar.db
 configs/config.yaml.redacted
 cron/jobs.json
+cuhk-tsinghua-ddp/ddp_admission_difficulty_research.md
 .gitignore
 growth.log
 growth.log.last
@@ -49,6 +50,11 @@ hft/review/T6_done.txt
 hft/review/T6_review.md
 hk_international_schools_application_guide.md
 hk_international_schools_application_guide.pdf
+ksc-golf-watch/config.json
+ksc-golf-watch/ksc_watch.py
+ksc-golf-watch/README.md
+ksc-golf-watch/release_probe.py
+ksc-golf-watch/run_probe.sh
 memory/memory.md
 memory/user-profile.md
 README.md

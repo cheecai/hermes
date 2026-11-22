@@ -1,47 +1,12 @@
-# Growth Log — 2026-11-15 22:03 HKT
+# Growth Log — 2026-11-22 22:01 HKT
 
-## + Files Added (62)
-  ahead_of_the_curve_ellis.pdf
-  ai_hot_topics_may_2025.md
-  cambridge-econ-interview/A-面试题库-Question-Bank.md
-  cambridge-econ-interview/A-面试题库-Question-Bank.pdf
-  cambridge-econ-interview/B-答题思路-Model-Answers.md
-  cambridge-econ-interview/B-答题思路-Model-Answers.pdf
-  cambridge-econ-interview/C-数学概率练习-Maths-Problems.md
-  cambridge-econ-interview/C-数学概率练习-Maths-Problems.pdf
-  cambridge-econ-interview/D-补充题库-Supplementary.md
-  cambridge-econ-interview/D-补充题库-Supplementary.pdf
-  cambridge-econ-interview/E-补充题库答案-Answers.md
-  cambridge-econ-interview/E-补充题库答案-Answers.pdf
-  cambridge-econ-interview/F-Personal-Statement-指南.md
-  cambridge-econ-interview/F-Personal-Statement-指南.pdf
-  cambridge-econ-interview/G-TMUA-2022-P1-精解.md
-  cambridge-econ-interview/G-TMUA-2022-P1-精解.pdf
-  cambridge-econ-interview/macro_radar.db
-  .gitignore
-  hermes_conversation_20260517_102335.json
-  hft/coder/explore_data.py
-  hft/coder/features.py
-  hft/coder/pipeline.py
-  hft/coder/T4_done.txt
-  hft/coder/train.py
-  hft/quant/paper_digest.cached_2026-07-23.md
-  hft/quant/paper_digest.cached_2026-07-25.md
-  hft/quant/paper_digest.cached_2026-08-05.md
-  hft/quant/paper_digest.cached_2026-08-08.md
-  hft/quant/paper_digest.cached_2026-09-15.md
-  hft/quant/paper_digest.cached_2026-09-16.md
-  hft/quant/paper_digest.empty_2026-08-08_attempt1.md
-  hft/quant/paper_digest.empty_2026-09-14_attempt1.md
-  hft/quant/paper_digest.empty_2026-09-15_attempt2.md
-  hft/quant/paper_digest.empty_2026-09-16_attempt1.md
-  hft/quant/paper_digest.empty_2026-09-16_attempt2.md
-  hft/quant/paper_digest.failed.md
-  hft/quant/paper_digest.md
-  hft/quant/T1_microstructure.md
-  hft/quant/T2_signal_literature.md
-  hft/quant/T3_feature_design.md
-  … plus 22 more
+## + Files Added (6)
+  cuhk-tsinghua-ddp/ddp_admission_difficulty_research.md
+  ksc-golf-watch/config.json
+  ksc-golf-watch/ksc_watch.py
+  ksc-golf-watch/README.md
+  ksc-golf-watch/release_probe.py
+  ksc-golf-watch/run_probe.sh
 
 ## Skills
   92 skills tracked
@@ -59,6 +24,8 @@
   user-profile.md: 20 lines
 
 ## Edited (tracked)
+   M .gitignore
    M growth.log
-   M scripts/hermes_backup.sh
+   M growth.log.last
+   M hft/quant/paper_digest.md
 
