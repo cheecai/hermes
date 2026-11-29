@@ -1,6 +1,6 @@
-# 📚 arXiv HFT Monitor — 2026-11-22
+# 📚 arXiv HFT Monitor — 2026-11-29
 
-**Total:** 79 papers | 🆕 New: 0 | 🔥 34 | 📌 45 | ⚡ 0
+**Total:** 74 papers | 🆕 New: 0 | 🔥 32 | 📌 42 | ⚡ 0
 
 ---
 
@@ -195,13 +195,6 @@
 
 💡 It directly analyzes CME market data packet/transaction timing, queueing, and latency at microsecond scale to derive HFT system design principles, squarely within microstructure and HFT infrastructure research.
 
-### [Agentic Limit Order Books: Phase Transitions and Market Impact](https://arxiv.org/abs/2609.31260)
-**Jan Rosenzweig** · q-fin.TR, cs.AI, q-fin.CP · 2026-09-25
-
-> We investigate the systemic macroscopic dynamics emerging from Limit Order Books (LOBs) populated exclusively by autonomous reinforcement-learning agentic traders. By formalizing agent interactions within a microscopic order-matching engine, we examine two fundamental quantitative phenomena: equilibrium phase transitions in order flow regime shifts, and the structural dynamics of market impact. We...
-
-💡 The paper directly models limit order book dynamics, order flow regime shifts, and market impact with agentic traders, squarely within microstructure and HFT research scope.
-
 ### [TensorLOB: Structure-Preserving Tensor Learning for Limit Order Book Forecasting](https://arxiv.org/abs/2611.02866)
 **Yuxuan Gu, Danilo Mandic** · cs.LG, q-fin.ST · 2026-11-02
 
@@ -229,13 +222,6 @@
 > Short-horizon price-trend prediction from limit order books in equity and intraday electricity markets requires models that combine predictive quality with low single-sample latency and a small serialized model size to keep pace with rapid and continuous market updates. We introduce MBOFormer, a 7,203-parameter causal transformer, and MBOFusion, a 14,371-parameter extension with a slow temporal-co...
 
 💡 It directly models market-by-order (level-3) event histories for short-horizon LOB forecasting with sub-millisecond latency and tiny model size, squarely targeting HFT-relevant microstructure prediction and deployment constraints.
-
-### [A Spread-Gated Hawkes-Flocking Model for Best Bid and Ask Dynamics, with an Application to Limit Order Placement](https://arxiv.org/abs/2609.36631)
-**Hyoeun Lee, Kiseop Lee** · q-fin.CP, q-fin.MF · 2026-09-29
-
-> We study the joint dynamics of the best bid and ask prices with a spread-gated Hawkes-flocking model. The model tracks four types of best-quote movements: spread-narrowing movements are switched off when the spread is at its one-tick minimum, and a cross-side excitation term, whose activation depends on the prevailing spread, links the two sides of the book. We show that the process is non-explosi...
-
-💡 The paper directly models best bid/ask quote dynamics with a Hawkes-flocking process on intraday LOB data and derives optimal limit order placement, squarely addressing microstructure, order book dynamics, and execution.
 
 ### [Stochastic Modelling of High-frequency (HF) Crypto Limit Order Book (LOB) with General Compound Marked Hawkes Process](https://arxiv.org/abs/2611.20839)
 **Mine Caglar, Serhat Guldogan, Anatoliy Swishchuk** · q-fin.MF, math.PR · 2026-11-16
@@ -410,7 +396,7 @@
 ### [When Hedging Changes the Payoff: Option Replication with Price Impact and Execution Costs](https://arxiv.org/abs/2609.36257)
 **David Itkin, Leandro Sánchez-Betancourt** · q-fin.MF, math.PR, q-fin.TR · 2026-09-28
 
-> Hedging a derivative by trading the underlying asset changes the payoff that the hedging intended to replicate. We study this phenomenon when trading generates price impact and execution costs. In a binomial model, we characterize replication through a fixed-point equation. In continuous time, we derive a nonlinear pricing PDE whose implicit terminal condition captures the nature of the moving tar...
+> Hedging a derivative by trading the underlying asset changes the payoff that the hedging intended to replicate. We study this phenomenon when trading generates price impact and execution costs. In a binomial model, we characterize replication through a fixed point equation. In continuous time, we derive a nonlinear pricing PDE whose implicit terminal condition captures the nature of the moving tar...
 
 💡 It models hedging with price impact and execution costs, deriving nonlinear PDEs and linking underlying LOB shape to option spreads—directly relevant to market impact and microstructure, though not tick-level HFT signals.
 
@@ -420,13 +406,6 @@
 > Market microstructure studies how trading rules turn orders into prices and allocations. Those rules have been rebuilt repeatedly: for floor traders, electronic limit order books and high-frequency trading, batch auctions and dark pools, blockchains run by automated market makers and block builders, and now AI agents that discover, pay for, and compete over resources. This survey traces that evolu...
 
 💡 Survey directly covers HFT, limit order books, AMMs, MEV/transaction ordering, and algorithmic collusion—core microstructure topics—though it is a broad conceptual survey rather than a tick-data empirical study.
-
-### [How Much Must a Private Mempool Hide? Exact Leakage Thresholds for Sandwich Attacks](https://arxiv.org/abs/2609.31379)
-**Tingyi Lin, Jiazhuo Li, Ruoran Lai** · cs.GT, cs.CR, q-fin.TR · 2026-09-25
-
-> Private and encrypted mempools hide pending transactions to stop sandwich attacks and other forms of maximal extractable value (MEV), but what they hide is rarely everything: a transaction's pair, direction, and a coarse range for its size can still leak. How much leakage makes sandwiching pay? We answer exactly for a fee-free constant-product automated market maker, the pricing rule behind Uniswa...
-
-💡 It models MEV/sandwich attacks on AMMs with leakage thresholds and auction dynamics, directly relevant to microstructure and HFT-adjacent MEV extraction, though focused on DEX/AMM rather than traditional LOB.
 
 ### [Which Past Matters? Training History and Multi-Forecast Horizon in Equity Transformers](https://arxiv.org/abs/2611.23126)
 **Chariton Chalvatzis** · q-fin.ST, cs.LG, q-fin.CP · 2026-11-17
@@ -505,13 +484,6 @@
 
 💡 Directly models trade durations in FX tick data with a novel ACD extension, relevant to intraday dynamics and microstructure, though not focused on LOB or HFT signals.
 
-### [End-to-End Neural Shrinkage of Indefinite Pairwise Correlation Matrices for Small-Cap-Inclusive Portfolios](https://arxiv.org/abs/2608.30446)
-**Christian Bongiorno, Lorenzo Villassero** · q-fin.PM, cs.LG, q-fin.ST · 2026-08-31
-
-> Small-cap-inclusive equity universes contain recently listed and intermittently traded securities, so enforcing a common look-back discards a substantial fraction of the available information. Pairwise-complete estimation preserves the longest overlap for each asset pair, but the resulting correlation matrix can be indefinite because its entries are computed on different samples. This prevents dir...
-
-💡 Directly applicable to microstructure via covariance estimation for portfolio optimization with market impact and execution frictions, though it focuses on daily rebalancing rather than tick-level HFT signals.
-
 ### [Risk-Sensitive Reinforcement Learning for an Options Market Maker: An Empirical Study with Real S&P 500 Options](https://arxiv.org/abs/2611.10956)
 **Jacky Chen, Ing-Haw Cheng, John Hull et al.** · q-fin.RM, cs.LG, q-fin.CP · 2026-11-07
 
@@ -519,17 +491,10 @@
 
 💡 It studies an options market maker hedging inventory risk with RL on real intraday-ish option data, touching market making, price impact/frictions, and risk management, though it focuses on hedging policy rather than LOB dynamics or HFT signals.
 
-### [Introducing the CZAR Loss: A Tailored Objective Function for Financial Log-Return Predictions](https://arxiv.org/abs/2609.36061)
-**Joel Pfeffer, J. M. Diederik Kruijssen, Florian Stecker et al.** · cs.LG, cs.CE, q-fin.CP · 2026-09-28
-
-> In quantitative finance, standard regression losses are misaligned with the economics of return prediction. As the conditional mean of financial log-returns is close to zero, symmetric losses such as the mean squared and mean absolute errors make the constant zero forecast a near-optimal solution, penalizing models with genuine but noisy directional skill. This applies both during training, where ...
-
-💡 It proposes a loss function for intraday return prediction with directional accuracy and LightGBM experiments on BTC tick-level data, directly relevant to HFT signal modeling though not order-book-specific.
-
 ### [Mean Field Games of Optimal Trading with an SPDE Model of the Limit Order Book](https://arxiv.org/abs/2610.38988)
 **Hanchao Liu, Dena Firoozi** · q-fin.MF · 2026-10-28
 
-> We develop a mean field game model for optimal trading in which the interaction among traders is mediated by the dynamics of the limit order book. The bid- and ask-side order densities are modelled as stochastic processes with values in infinite-dimensional function spaces that solve stochastic partial differential equations (SPDEs) with stochastic order submission rates and multiplicative infinit...
+> We develop a mean field game (MFG) model for optimal trading in which the interaction among traders is mediated by the dynamics of the limit order book. The bid- and ask-side order densities are modeled as stochastic processes taking values in infinite-dimensional function spaces, and solve semilinear stochastic partial differential equations (SPDEs) with stochastic, time-varying order submission ...
 
 💡 It models limit order book dynamics with order flow, price impact, and strategic trading via mean field games, directly engaging microstructure themes though at a theoretical/aggregate rather than empirical tick-data level.
 
@@ -554,13 +519,13 @@
 
 💡 Directly addresses transient and cross-impact in multi-asset futures trading over days, relevant to execution cost modeling and market impact research, though not tick-level HFT.
 
-### [The Market's Conditioning Representation: Equilibrium, Crowding, and Convention Multiplicity](https://arxiv.org/abs/2608.18299)
-**Alejandro Rodriguez Dominguez** · q-fin.PM · 2026-08-18
+### [End-to-End Neural Shrinkage of Indefinite Pairwise Correlation Matrices for Small-Cap-Inclusive Portfolios](https://arxiv.org/abs/2608.30446)
+**Christian Bongiorno, Lorenzo Villassero** · q-fin.PM, cs.LG, q-fin.ST · 2026-08-31
 
-> Asset-pricing models typically condition on a fixed information set. This paper endogenises the market's conditioning architecture by allowing portfolios to choose representations whose induced exposures affect prices. Capital allocated across representations determines aggregate positions and the clearing premium, while price feedback changes representation value and, through causal certification...
+> Small-cap-inclusive equity universes contain recently listed and intermittently traded securities, so enforcing a common look-back discards a substantial fraction of the available information. Pairwise-complete estimation preserves the longest overlap for each asset pair, but the resulting correlation matrix can be indefinite because its entries are computed on different samples. This prevents dir...
 
-💡 Directly applicable to microstructure via representation crowding, cross-impact, and price feedback, though it focuses on equilibrium conventions rather than tick-level HFT signals.
+💡 Directly applicable to microstructure via covariance estimation for portfolio optimization with market impact and execution frictions, though it focuses on daily rebalancing rather than tick-level HFT signals.
 
 
 ---
-_Generated: 2026-11-22 00:05_
+_Generated: 2026-11-29 00:04_

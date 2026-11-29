@@ -1,12 +1,7 @@
-# Growth Log — 2026-11-22 22:01 HKT
+# Growth Log — 2026-11-29 22:00 HKT
 
-## + Files Added (6)
-  cuhk-tsinghua-ddp/ddp_admission_difficulty_research.md
-  ksc-golf-watch/config.json
-  ksc-golf-watch/ksc_watch.py
-  ksc-golf-watch/README.md
-  ksc-golf-watch/release_probe.py
-  ksc-golf-watch/run_probe.sh
+## + Files Added (1)
+  robert-pku-thu-2027/email-drafts.md
 
 ## Skills
   92 skills tracked
@@ -24,7 +19,6 @@
   user-profile.md: 20 lines
 
 ## Edited (tracked)
-   M .gitignore
    M growth.log
    M growth.log.last
    M hft/quant/paper_digest.md
