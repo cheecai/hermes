@@ -270,8 +270,8 @@ When a scheduled job claims to send notifications (Telegram, Discord, etc.):
 **⚠️ Env vars must be explicitly exported in cron job prompts.** The prompt runs in a bare shell environment that does NOT inherit the calling user's shell variables. `${TELEGRAM_BOT_TOKEN}` in a YAML config is only useful if the Python code calls `os.expandvars()` AND the shell that runs the Python process has those vars set. In a Hermes cron job prompt, you must export them explicitly:
 
 ```bash
-export TELEGRAM_BOT_TOKEN="8313062514:AAEp7u8-bay9jD5z0RJ5FBlkC_CSLccHSEI"
-export TELEGRAM_CHAT_ID="8709663968"
+export TELEGRAM_BOT_TOKEN="<set in ~/.hermes/backup.env, chmod 600 — never commit a literal>"
+export TELEGRAM_CHAT_ID="<set in ~/.hermes/backup.env>"
 cd /home/claw/git/trend && PYTHONPATH=/home/claw/git/trend python macro_radar/main.py analyze --push
 ```
 
