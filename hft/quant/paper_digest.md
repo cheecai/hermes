@@ -1,10 +1,17 @@
-# 📚 arXiv HFT Monitor — 2026-11-29
+# 📚 arXiv HFT Monitor — 2026-12-06
 
-**Total:** 74 papers | 🆕 New: 0 | 🔥 32 | 📌 42 | ⚡ 0
+**Total:** 66 papers | 🆕 New: 0 | 🔥 32 | 📌 34 | ⚡ 0
 
 ---
 
 ## 🔥 Highly Relevant (5/5)
+
+### [Augmenting LSTM performance on financial time series forecasting via architecture search](https://arxiv.org/abs/2612.01811)
+**Gianluca Peri, Francesco D'Angelo, Andrea Nocentini et al.** · cs.LG, q-fin.TR · 2026-12-01
+
+> Modern machine learning models for financial time series forecasting, e.g. DeepLOB, leverage ad hoc architectures, characterized by strong inductive biases, to achieve state-of-the-art performance. We show that the architectural tailoring can be avoided, with minimal performance losses, by deploying appropriate NAS (Neural Architecture Search) techniques on LSTM (Long Short-Term Memory) models. Th...
+
+💡 The paper directly targets LOB-based financial forecasting with LSTM/NAS architectures and top-of-book/full LOB data, making it highly applicable to microstructure and HFT signal research.
 
 ### [Algorithmic Market Making Can Lead to Rough Volatility Through the Order Book](https://arxiv.org/abs/2611.24028)
 **Sai Niranjan Ramachandran** · cs.LG, q-fin.MF, q-fin.TR · 2026-11-18
@@ -188,19 +195,19 @@
 
 💡 It directly studies priority gas auction cadence, searcher bidding competition, latency-based ordering, and micro-auction dynamics at 200ms timescales—core HFT/microstructure concerns in on-chain markets.
 
-### [Packets, Transactions and Queues: Design Principles for HFT Systems from a Measurement Study of CME Market Data](https://arxiv.org/abs/2609.32848)
-**Vincent Maciejewski** · q-fin.TR, cs.DC, cs.PF · 2026-09-26
-
-> HFT systems are conventionally built as a single-threaded event loop, on the rule that every thread hop adds latency. We test that rule against a measurement study of more than a year of CME market data for the NQ front-month contract, following every packet and matching-engine transaction through the feed's two exchange timestamps, and checking the results against a live production receiver. Pack...
-
-💡 It directly analyzes CME market data packet/transaction timing, queueing, and latency at microsecond scale to derive HFT system design principles, squarely within microstructure and HFT infrastructure research.
-
 ### [TensorLOB: Structure-Preserving Tensor Learning for Limit Order Book Forecasting](https://arxiv.org/abs/2611.02866)
 **Yuxuan Gu, Danilo Mandic** · cs.LG, q-fin.ST · 2026-11-02
 
 > The limit order book (LOB) records outstanding buy and sell orders across multiple price levels. Its state evolves over time across market side, price level, and order attribute, naturally forming a multiway structure. However, existing LOB models typically flatten these dimensions into a matrix model, thus obscuring the existing structural relationships. Starting from first principles and the mar...
 
 💡 It directly models limit order book structure (side, price level, order attribute) for short-horizon LOB forecasting on tick-level FI-2010 data, squarely within microstructure and HFT signal research.
+
+### [Packets, Transactions and Queues: Design Principles for HFT Systems from a Measurement Study of CME Market Data](https://arxiv.org/abs/2609.32848)
+**Vincent Maciejewski** · q-fin.TR, cs.DC, cs.PF · 2026-09-26
+
+> HFT systems are conventionally built as a single-threaded event loop, on the rule that every thread hop adds latency. We test that rule against a measurement study of more than a year of CME market data for the NQ front-month contract, following every packet and matching-engine transaction through the feed's two exchange timestamps, and checking the results against a live production receiver. Pack...
+
+💡 It directly analyzes CME market data packet/transaction timing, queueing, and latency at microsecond scale to derive HFT system design principles, squarely within microstructure and HFT infrastructure research.
 
 ### [Herding or Racing? Decomposing Cross-Account Order-Flow Persistence in On-Chain Markets](https://arxiv.org/abs/2611.02616)
 **Yichong Bai** · cs.CE, q-fin.CP · 2026-11-02
@@ -216,13 +223,6 @@
 
 💡 The paper directly addresses market making with Hawkes-modeled order flow, RL-based quoting policies, and order arrival intensity estimation, all core to HFT and microstructure research.
 
-### [Event History Over Scale: Compact Transformers for Low-Latency Limit Order Book Forecasting](https://arxiv.org/abs/2610.02917)
-**David Schaurecker, Lasse B. Strand, Kevin O'Sullivan et al.** · q-fin.CP, cs.CE · 2026-10-02
-
-> Short-horizon price-trend prediction from limit order books in equity and intraday electricity markets requires models that combine predictive quality with low single-sample latency and a small serialized model size to keep pace with rapid and continuous market updates. We introduce MBOFormer, a 7,203-parameter causal transformer, and MBOFusion, a 14,371-parameter extension with a slow temporal-co...
-
-💡 It directly models market-by-order (level-3) event histories for short-horizon LOB forecasting with sub-millisecond latency and tiny model size, squarely targeting HFT-relevant microstructure prediction and deployment constraints.
-
 ### [Stochastic Modelling of High-frequency (HF) Crypto Limit Order Book (LOB) with General Compound Marked Hawkes Process](https://arxiv.org/abs/2611.20839)
 **Mine Caglar, Serhat Guldogan, Anatoliy Swishchuk** · q-fin.MF, math.PR · 2026-11-16
 
@@ -232,10 +232,17 @@
 
 ## 📌 Relevant (4/5)
 
+### [The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets](https://arxiv.org/abs/2612.05866)
+**Yiyao Yang** · stat.AP, q-fin.TR · 2026-12-03
+
+> Institutional traders increasingly deploy foundation large language models (LLMs) to parse real-time news and execute low-latency algorithmic strategies, yet shared model architectures risk synchronizing order flows across the market. Exploiting the public launch of GPT4 as an exogenous shock in a 24/7 digital asset market free of trading halts, we employ a triple-difference (DDD) design across 20...
+
+💡 It examines intraday microstructure effects (bid-ask spreads, price discovery, flash-crash tail risk, order splitting, market-making backtests) in a 24/7 digital asset market, making it likely relevant to HFT/microstructure despite its systemic-risk framing and lack of explicit LOB/tick-level modeling.
+
 ### [Trading Before a Committed Rebalance](https://arxiv.org/abs/2611.25762)
 **Khizar Qureshi** · q-fin.TR, math.OC, q-fin.MF · 2026-11-19
 
-> An institution must complete a portfolio adjustment, but traders who prepare inventory for it can choose whether to participate. We study how public forecasts affect the institution's cost in a Bayesian execution game with optional activation, transient impact, and uniform-price terminal completion. The curvature of equilibrium cost as a function of the posterior target mean determines the value o...
+> A public forecast of a committed portfolio adjustment changes both the institution's preparation and the inventory that other traders choose to supply. We characterize its effect on institutional expenditure in a Bayesian quantity game with avoidable activation and uniform-price terminal completion. For scalar targets, every refinement weakly lowers cost when participation is fixed. Optional suppl...
 
 💡 It models strategic pre-positioning and inventory supply around anticipated institutional rebalances with transient price impact and Bayesian execution games, directly relevant to market microstructure and execution/price-impact research, though it is theoretical and lacks tick-level HFT signal or LOB modeling.
 
@@ -379,33 +386,12 @@
 
 💡 It studies RL-based order execution on 5-minute BTC/USDT limit order book data with implementation shortfall, tail risk, and training stability, directly engaging execution algorithms and LOB microstructure though at a coarser 5-minute aggregation rather than tick-level HFT signals.
 
-### [Beyond Supra-Competitive Outcomes: Collusive Behaviour in Deep Reinforcement Learning for Optimal Execution Games](https://arxiv.org/abs/2610.00619)
-**Christos Spyridon Koulouris, Carlo Campajola** · q-fin.TR, cs.AI · 2026-09-30
+### [Model Order Selection for Overparameterized Hidden Markov Models](https://arxiv.org/abs/2611.38469)
+**Ghaleb Khalil, Tim Leung** · stat.ML, cs.LG, math.ST · 2026-11-28
 
-> In this paper, we extend earlier findings of supra-competitive outcomes in optimal-execution games by identifying a learned punitive mechanism that deters deviations and provides behavioural evidence of collusion. We investigate this mechanism in a two-player, finite-horizon Almgren-Chriss liquidation game. Independent proximal policy optimisation agents with access to within-episode price and act...
+> In an overparameterized HMM, additional fitted states may be weakly occupied, behaviorally redundant, or unstable rather than representing new dynamics. Therefore, selecting the optimal number of hidden states requires distinguishing nominal states from genuinely distinct latent structure. We propose a novel method called the Behavioral-Complexity Model-Order Selection (BCMOS). It combines posteri...
 
-💡 It studies multi-agent RL for optimal execution (Almgren-Chriss liquidation), directly touching intraday trading strategy, price impact, and strategic order flow dynamics relevant to microstructure and algorithmic execution research.
-
-### [A Generalized Langevin Model of Latent Liquidity and Concave Price Impact](https://arxiv.org/abs/2609.37872)
-**Andrey Itkin** · q-fin.TR, q-fin.CP, q-fin.MF · 2026-09-29
-
-> We model market impact as the response to submitted order flow net of counterflow from latent traders, activated when price displacements from the level that would prevail without the order exceed individual thresholds. Order flow depletes this pool, and a generalized Langevin equation governs its recovery over several time scales. Its memory kernels are finite sums of exponentials, so its Markovi...
-
-💡 It models order flow, latent liquidity, and concave/square-root price impact with multi-timescale memory kernels, directly engaging market impact and liquidity microstructure theory though without tick-level empirical calibration or HFT signal testing.
-
-### [When Hedging Changes the Payoff: Option Replication with Price Impact and Execution Costs](https://arxiv.org/abs/2609.36257)
-**David Itkin, Leandro Sánchez-Betancourt** · q-fin.MF, math.PR, q-fin.TR · 2026-09-28
-
-> Hedging a derivative by trading the underlying asset changes the payoff that the hedging intended to replicate. We study this phenomenon when trading generates price impact and execution costs. In a binomial model, we characterize replication through a fixed point equation. In continuous time, we derive a nonlinear pricing PDE whose implicit terminal condition captures the nature of the moving tar...
-
-💡 It models hedging with price impact and execution costs, deriving nonlinear PDEs and linking underlying LOB shape to option spreads—directly relevant to market impact and microstructure, though not tick-level HFT signals.
-
-### [Evolution of Market Microstructure in the Age of AI](https://arxiv.org/abs/2609.33058)
-**Irene Aldridge** · econ.EM, cs.GT, q-fin.GN · 2026-09-27
-
-> Market microstructure studies how trading rules turn orders into prices and allocations. Those rules have been rebuilt repeatedly: for floor traders, electronic limit order books and high-frequency trading, batch auctions and dark pools, blockchains run by automated market makers and block builders, and now AI agents that discover, pay for, and compete over resources. This survey traces that evolu...
-
-💡 Survey directly covers HFT, limit order books, AMMs, MEV/transaction ordering, and algorithmic collusion—core microstructure topics—though it is a broad conceptual survey rather than a tick-data empirical study.
+💡 It develops HMM order-selection methodology applied to limit order book data, directly relevant to microstructure modeling of LOB dynamics, though it is a statistical estimation method rather than an HFT signal or execution study.
 
 ### [Which Past Matters? Training History and Multi-Forecast Horizon in Equity Transformers](https://arxiv.org/abs/2611.23126)
 **Chariton Chalvatzis** · q-fin.ST, cs.LG, q-fin.CP · 2026-11-17
@@ -442,47 +428,12 @@
 
 💡 It develops identification and estimation theory for multivariate Hawkes processes—the core statistical tool for modeling self- and cross-excitation in high-frequency trade/order-flow event data—with a crypto transaction application, though it is methodological rather than directly about LOB dynamics or HFT signals.
 
-### [Nyström Attention Matches Full Attention for Cross-Sectional Stock Prediction](https://arxiv.org/abs/2609.08106)
-**Kunhan Guo** · cs.LG, q-fin.ST · 2026-09-08
+### [A Generalized Langevin Model of Latent Liquidity and Concave Price Impact](https://arxiv.org/abs/2609.37872)
+**Andrey Itkin** · q-fin.TR, q-fin.CP, q-fin.MF · 2026-09-29
 
-> MASTER's inter-stock multi-head attention -- the module responsible for modeling cross-sectional stock relationships -- accounts for 42.5% of model parameters and 25% of predictive value. We systematically decompose this module and uncover a surprising structure: the learned attention is near-uniform (perplexity 278/300), yet forcing exact uniformity eliminates all cross-sectional discrimination. ...
+> We model market impact as the response to submitted order flow net of counterflow from latent traders, activated when price displacements from the level that would prevail without the order exceed individual thresholds. Order flow depletes this pool, and a generalized Langevin equation governs its recovery over several time scales. Its memory kernels are finite sums of exponentials, so its Markovi...
 
-💡 Directly applicable to microstructure via low-rank attention for cross-sectional stock prediction, with relevance to order flow and LOB modeling, though not focused on tick-level HFT signals.
-
-### [Regimes in the Order Flow](https://arxiv.org/abs/2609.07989)
-**Ramzi Jebali** · q-fin.TR, q-fin.CP, q-fin.MF · 2026-09-07
-
-> Financial markets alternate between periods of relative stability and instability, with structural breaks marking the transitions between these regimes. Identifying such breaks in real time is a central requirement for any trading or risk system operating at high frequency. This report studies Bayesian Online Changepoint Detection (BOCPD) and two extensions proposed in the literature, and applies ...
-
-💡 Directly applies real-time Bayesian changepoint detection to signed order flow, a core microstructure signal for regime shifts in high-frequency trading.
-
-### [Evaluating the Predictive Validity of ICT's Accumulation-Manipulation-Distribution (AMD) Model on CME E-Mini NASDAQ-100 Futures](https://arxiv.org/abs/2610.35887)
-**Veer Taylor** · stat.AP, q-fin.ST, q-fin.TR · 2026-09-07
-
-> To our knowledge, this paper provides the first systematic quantitative evaluation of the ICT Accumulation-Manipulation-Distribution (AMD) model on CME E-Mini NASDAQ-100 futures (NQ). The AMD model proposes that institutional participants structure intraday price delivery in three phases: overnight accumulation in the Asian session, a deliberate false breakout during London, and directional delive...
-
-💡 It tests intraday order-flow/liquidity-pool hypotheses on 15-minute futures data with session-based timing, false-breakout detection, and regime-conditional signal validity—directly relevant to microstructure and short-horizon prediction, though limited by coarse 15-min bars and no LOB/tick-level data.
-
-### [Filtering without recursion and some of its uses in financial economics](https://arxiv.org/abs/2609.07207)
-**Simon Donker van Heel, Neil Shephard** · econ.EM, q-fin.ST, stat.ME · 2026-09-07
-
-> We develop a filter for time series, defined at each time $t$ as the minimizer of a discounted convex combination of observed and expected losses. The filter can be estimated by simulation to an arbitrary level of accuracy in $O(1)$ flops at each time point $t$ and can be run for all values $t=1,...,T$ in parallel. These methods are applied to robustly compute a preaveraged price process from the ...
-
-💡 Directly applies to high-frequency trade-level data (1.5M trades/day) for robust preaveraged price estimation and volatility signature analysis, addressing microstructure noise with non-linear filtering.
-
-### [Optimal Stratified Allocation for Rare-Event Onset Forecasting in Dependent Sequences](https://arxiv.org/abs/2609.04420)
-**Jaskaran Singh** · math.ST, q-fin.ST, stat.ML · 2026-09-03
-
-> Let a finite population of n labelled examples carry a class-weighted loss, with pi*n in a rare positive class weighted by N0/N1. We study estimation of total risk from a subsample K << n under designs allocating K0 and K1 draws to the two strata.   We derive the exact finite-population variance of the weighted risk estimator under class-conditional sampling without replacement and solve for the o...
-
-💡 Directly applies stratified sampling theory to rare-event onset forecasting in financial price regimes, with explicit relevance to intraday/event-driven microstructure prediction and design-based efficiency analysis.
-
-### [Modeling Trade Durations under Temporal Granularity Effects in Forex Markets](https://arxiv.org/abs/2609.02660)
-**Vladimír Holý** · q-fin.ST · 2026-09-02
-
-> Trade durations in high-frequency foreign exchange data exhibit increased occurrence near integer values. To address this empirical phenomenon, we propose the granularity-adjusted autoregressive conditional duration (GA-ACD) model. It is based on a novel two-component mixture distribution consisting of a standard generalized gamma component for regular durations and a second component that locally...
-
-💡 Directly models trade durations in FX tick data with a novel ACD extension, relevant to intraday dynamics and microstructure, though not focused on LOB or HFT signals.
+💡 It models order flow, latent liquidity, and concave/square-root price impact with multi-timescale memory kernels, directly engaging market impact and liquidity microstructure theory though without tick-level empirical calibration or HFT signal testing.
 
 ### [Risk-Sensitive Reinforcement Learning for an Options Market Maker: An Empirical Study with Real S&P 500 Options](https://arxiv.org/abs/2611.10956)
 **Jacky Chen, Ing-Haw Cheng, John Hull et al.** · q-fin.RM, cs.LG, q-fin.CP · 2026-11-07
@@ -512,20 +463,13 @@
 
 💡 It develops optimal trading filters under transient price impact and derives execution policies from predictive signals, directly engaging market impact models and execution algorithm design relevant to microstructure and HFT.
 
-### [Convex Modeling of Price Cross-Impact over Time](https://arxiv.org/abs/2609.04712)
-**Vincent Yinjun-Wang, Madeleine Udell** · math.OC, q-fin.CP, q-fin.PM · 2026-09-04
+### [Generalised Market Impact for Equities and Derivatives](https://arxiv.org/abs/2611.37685)
+**Bernhard K Meister** · q-fin.PM · 2026-11-27
 
-> Transaction costs can make or break a trading strategy, particularly in relative-value trading of commodity and macro markets, where edges are a few basis points. Price impact is a central component of transaction cost. Price impact models usually include self-impact (a trade in a contract moves that contract's price) but omit two well-documented effects: cross-impact (a trade in one contract also...
+> Market impact is often discussed from the perspective of the liquidity taker, whose orders move the price. We take the perspective of the liquidity provider, who must decide at what price to accept the resulting inventory. Under a mean-variance criterion, we derive how the provider's quote adjustment scales with position size. The resulting exponent depends on three inputs. Two govern the scaling ...
 
-💡 Directly addresses transient and cross-impact in multi-asset futures trading over days, relevant to execution cost modeling and market impact research, though not tick-level HFT.
-
-### [End-to-End Neural Shrinkage of Indefinite Pairwise Correlation Matrices for Small-Cap-Inclusive Portfolios](https://arxiv.org/abs/2608.30446)
-**Christian Bongiorno, Lorenzo Villassero** · q-fin.PM, cs.LG, q-fin.ST · 2026-08-31
-
-> Small-cap-inclusive equity universes contain recently listed and intermittently traded securities, so enforcing a common look-back discards a substantial fraction of the available information. Pairwise-complete estimation preserves the longest overlap for each asset pair, but the resulting correlation matrix can be indefinite because its entries are computed on different samples. This prevents dir...
-
-💡 Directly applicable to microstructure via covariance estimation for portfolio optimization with market impact and execution frictions, though it focuses on daily rebalancing rather than tick-level HFT signals.
+💡 It models liquidity-provider quote adjustment and price impact from inventory risk, directly relevant to market impact models and bid-ask spread dynamics, though it is theoretical rather than tick-level empirical.
 
 
 ---
-_Generated: 2026-11-29 00:04_
+_Generated: 2026-12-06 00:04_
