@@ -32,12 +32,12 @@ See `memory/memory.md` and `memory/user-profile.md`.
 
 ## Cron Jobs
 
-See `cron/jobs.json`. Active jobs:
+See `cron/jobs.json` (snapshot of the default profile's live cron state).
 - `macro_collect` — 07:50 & 16:50 daily
-- `macro_morning_brief` — 00:00 daily
-- `macro_evening_brief` — 09:00 daily
+- `macro_morning_brief` — 08:00 daily
+- `macro_evening_brief` — 20:00 daily
 - `macro_weekly_report` — 10:00 every Monday
-- `workspace_diff_backup` — 22:00 every Sunday
+- `hermes_weekly_backup` — 22:00 every Sunday
 
 ## GitHub Auth
 

@@ -1,4 +1,4 @@
-# Growth Log — 2026-12-06 22:00 HKT
+# Growth Log — 2026-12-06 22:43 HKT
 
 ## File set unchanged
 
@@ -6,11 +6,11 @@
   92 skills tracked
 
 ## Cron Jobs
-  - workspace_diff_backup: Daily 21:00 Asia/Hong_Kong | active
-  - macro_collect: 07:50 & 16:50 daily | ok
-  - macro_morning_brief: 00:00 daily | error
-  - macro_evening_brief: 09:00 daily | ok
-  - macro_weekly_report: 10:00 every Monday
+  - macro_collect: 50 7,16 * * * | ok
+  - macro_morning_brief: 0 8 * * * | ok
+  - macro_evening_brief: 0 20 * * * | ok
+  - macro_weekly_report: 0 10 * * 1 | ok
+  - hermes_weekly_backup: 0 22 * * 0 | error
   (5 jobs)
 
 ## Memory
@@ -18,6 +18,8 @@
   user-profile.md: 20 lines
 
 ## Edited (tracked)
+   M README.md
+   M cron/jobs.json
    M growth.log
-   M hft/quant/paper_digest.md
+   M scripts/hermes_backup.sh
 
