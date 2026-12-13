@@ -1,6 +1,11 @@
-# Growth Log — 2026-12-06 22:43 HKT
+# Growth Log — 2026-12-13 22:00 HKT
 
-## File set unchanged
+## + Files Added (5)
+  node-qr-new/share-link.txt
+  node-qr-new/share-qr.png
+  reality-qr/reality-qr.png
+  reality-qr/share-link.txt
+  reality-qr/share-qr.png
 
 ## Skills
   92 skills tracked
@@ -18,8 +23,7 @@
   user-profile.md: 20 lines
 
 ## Edited (tracked)
-   M README.md
-   M cron/jobs.json
    M growth.log
-   M scripts/hermes_backup.sh
+   M growth.log.last
+   M hft/quant/paper_digest.md
 
