@@ -1,6 +1,6 @@
-# Growth Log — 2026-12-13 22:04 HKT
+# Growth Log — 2026-12-13 22:12 HKT
 
-## File set unchanged
+## File set unchanged (vs 2026-12-06 backup)
 
 ## Skills
   92 skills tracked
@@ -17,7 +17,47 @@
   memory.md: 41 lines
   user-profile.md: 20 lines
 
-## Edited (tracked)
+## Edited (tracked) since 2026-12-06
    M .gitignore
+   M growth.log
+   M hft/quant/paper_digest.md
    M scripts/hermes_backup.sh
 
+## Weekly changes
+
+### hft/quant/paper_digest.md — arXiv HFT monitor refresh (2026-12-06 → 2026-12-13)
+  - Totals: 66 → 59 papers; Highly Relevant 32 → 29; Pinned 34 → 30
+  - New in "Highly Relevant":
+      · Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework (2612.12087)
+      · BATTLE: Belief-Augmented Two-Timescale Learning for General-Sum Stochastic Games / Algorithmic Collusion (2612.07868)
+      · Generalised Market Impact for Equities and Derivatives (2611.37685)
+  - Dropped from the tracked set:
+      · Latent Continuum of Regimes in Limit Order Book Dynamics (2610.05740)
+      · Priority Gas Auction Cadence and Searcher Competition on Base (2610.03922)
+      · Packets, Transactions and Queues: HFT Systems from CME Market Data (2609.32848)
+      · Reinforcement Learning with Hawkes-Structured Networks for Market Making (2610.16524)
+      · A Finite Bid–Ask Spread from Replenishment Displaced from the Quote (2610.07985)
+      · Measuring Trade Direction in a Prediction Market: Polymarket (2610.06412)
+      · Mixture-of-Experts for Cryptocurrency Order Execution (2610.03369)
+      · A Generalized Langevin Model of Latent Liquidity and Concave Price Impact (2609.37872)
+      · Bias correcting transaction cost models (2610.25445)
+
+### scripts/hermes_backup.sh — secret screen extended to proxy/VPN URIs
+  - New rules: proxy_vless_uri, proxy_vmess_uri, proxy_trojan_uri,
+    proxy_hysteria2_uri, proxy_hy2_uri, proxy_tuic_uri, proxy_shadowsocks_uri
+  - pem_private_key rule tightened (trailing '-' so it cannot swallow the next rule)
+
+### .gitignore — proxy credential files excluded
+  - node-qr-new/, reality-qr/, *share-link.txt, *share-qr.png
+
+## Security incident — credential leak (resolved)
+  - A concurrent backup job committed VLESS Reality node share links
+    (server IP, port, client UUID, Reality pbk) + QR codes and pushed them
+    to this PUBLIC repo at 22:00:42 (commit a7dbee5).
+  - The secret screen missed them: it had no proxy-URI rules.
+  - History rewritten: node-qr-new/ and reality-qr/ removed from all commits;
+    the live Telegram bot token in skills/hermes-agent/SKILL.md redacted.
+  - Verified: no vless/vmess/trojan/ss/hysteria2/hy2/tuic URI, no ghp_/github_pat_/
+    sk-/AKIA/xox token, no PEM key, no Telegram token reachable from master.
+  - ACTION REQUIRED (server-side, not fixable in git): rotate the proxy node
+    UUID + Reality keypair, and rotate the Telegram bot token.
