@@ -49,3 +49,10 @@ ksc-golf-watch/.venv/
 
 # Database snapshots
 macro-radar-backups/
+
+# Proxy/VPN share links and QR codes — live credentials (server IP, port,
+# client UUID, Reality pbk). This repo is PUBLIC; never track these.
+node-qr-new/
+reality-qr/
+*share-link.txt
+*share-qr.png

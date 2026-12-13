@@ -33,7 +33,14 @@ github_fine_grained_pat|github_pat_[A-Za-z0-9_]{22,}
 generic_api_key|sk-[A-Za-z0-9_-]{32,}
 aws_access_key_id|AKIA[0-9A-Z]{16}
 slack_token|xox[baprs]-[A-Za-z0-9-]{10,}
-pem_private_key|-----BEGIN [A-Z ]*PRIVATE KEY-----'
+pem_private_key|-----BEGIN [A-Z ]*PRIVATE KEY-----
+proxy_vless_uri|vless://[A-Za-z0-9][A-Za-z0-9-]{7,}@
+proxy_vmess_uri|vmess://[A-Za-z0-9+/=]{30,}
+proxy_trojan_uri|trojan://[A-Za-z0-9][A-Za-z0-9-]{7,}@
+proxy_hysteria2_uri|hysteria2://[A-Za-z0-9][A-Za-z0-9-]{7,}@
+proxy_hy2_uri|hy2://[A-Za-z0-9][A-Za-z0-9-]{7,}@
+proxy_tuic_uri|tuic://[A-Za-z0-9][A-Za-z0-9-]{7,}@
+proxy_shadowsocks_uri|ss://[A-Za-z0-9+/=]{20,}@'
 
 # One combined ERE for the fast pass; the rules above stay the source of truth.
 SECRET_COMBINED=""
