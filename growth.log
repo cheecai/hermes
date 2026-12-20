@@ -25,17 +25,22 @@
 
 ### hft/quant/paper_digest.md — arXiv HFT monitor refresh (2026-12-13 → 2026-12-20)
   - Totals: 59 → 59 papers; Highly Relevant 29 → 31; Pinned 30 → 28
-  - New in "Highly Relevant":
+  - Note on the digest's own "🆕 New: 0" counter: it counts papers newly
+    fetched from the arXiv API that run. No new PDF landed in hft/papers/
+    after 2026-12-18 (newest: 2612.26164.pdf), so the 2026-12-20 refresh
+    fetched 0 new papers and re-scored/rotated the existing 59-paper pool.
+  - New in "Highly Relevant" (3 added, 1 dropped out of the section):
       · Probabilistic mid-price forecasting with relative order book representations (2612.21695)
       · Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation (2612.19711)
-  - New in "Relevant":
+      · TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans (2612.26164)
+  - New in "Relevant" (3 added):
       · Market Making and Informed Trading: Leakage of Information and Adverse Selection (2612.18365)
       · PEG-Bench: Auditing Predictive Rankings Against Post-Cost Performance (2612.23048)
       · Back-running in the continuous-time Kyle-Back model: equilibrium breakdown and recovery (2612.18024)
-  - Promoted to "Highly Relevant":
-      · TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans (2612.26164)
-  - Dropped from the tracked set:
+  - Promoted from "Relevant" to "Highly Relevant": none
+  - Dropped from "Highly Relevant":
       · Market Impact Estimation via Causal Foundation Models (2610.12537)
+  - Dropped from "Relevant":
       · Diffusive Market Impact: A Consistent Microfoundation (2610.11691)
       · On Bonart's interpretation of the Square-Root Impact Law (2610.10053)
       · Modelling Regime Shifts in Continuous Intraday Electricity Markets with State-dependent Hawkes Processes (2610.08169)
@@ -49,9 +54,18 @@
   - Secret screen: clean (171 candidate files scanned)
 
 ### Cron jobs
-  - 5 jobs tracked; hermes_weekly_backup still shows last_status=error from the
-    2026-12-13 run (HTTP 429 token-plan rate limit) — cron/jobs.json is a
-    snapshot and had not been refreshed by a newer successful run.
+  - 5 jobs tracked. The tracked cron/jobs.json is a stale snapshot (last
+    refreshed 2026-12-06), so the "## Cron Jobs" section above is not
+    authoritative. Live status read from ~/.hermes/cron/jobs.json +
+    ~/.hermes/cron/executions.db:
+      · hermes_weekly_backup: ok — 2026-12-20 22:00 run completed
+        (2026-12-13 and 2026-11-29 also completed).
+      · macro_collect: error — HTTP 429 token-plan rate limit on 2026-12-20
+        07:50 and 16:50 (failure_streak=2); last success 2026-12-19 16:50.
+      · macro_morning_brief / macro_evening_brief / macro_weekly_report: ok.
+  - The "hermes_weekly_backup | error" line in the tracked snapshot is the
+    2026-12-06 run's 429, left stale by the snapshot — the 2026-12-13 and
+    2026-12-20 runs both succeeded.
 
 ### Security incident follow-up (2026-12-13 leak)
   - Git side unchanged since the history rewrite: no vless/vmess/trojan/ss/hy2/tuic
