@@ -1,10 +1,24 @@
-# 📚 arXiv HFT Monitor — 2026-12-13
+# 📚 arXiv HFT Monitor — 2026-12-20
 
-**Total:** 59 papers | 🆕 New: 0 | 🔥 29 | 📌 30 | ⚡ 0
+**Total:** 59 papers | 🆕 New: 0 | 🔥 31 | 📌 28 | ⚡ 0
 
 ---
 
 ## 🔥 Highly Relevant (5/5)
+
+### [Probabilistic mid-price forecasting with relative order book representations](https://arxiv.org/abs/2612.21695)
+**Peiguang Zhang, Heping Fang, Peng Yang** · q-fin.TR · 2026-12-14
+
+> Probabilistic mid-price forecasting guides liquidity provision, yet differing price scales, depth, and static-quote rates complicate calibration across stocks. Existing workflows either leak unit mismatch or collapse spreads under adaptive scaling, while models entangle coordinates with bilateral history. To separate both effects, the Relative-state Limit Order Book predictor (RelaLOB) pairs relat...
+
+💡 The paper directly addresses probabilistic mid-price forecasting using relative limit order book representations, with explicit focus on order book features, bid-ask spread dynamics, quote activity, and calibration across intraday panels—core HFT and microstructure topics.
+
+### [Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation](https://arxiv.org/abs/2612.19711)
+**Ximan Sun, Yanhui Ren, Zhipeng Cao** · cs.LG, q-fin.TR · 2026-12-12
+
+> A limit order book simulator may need to support new order sizes after its no-action dynamics have been calibrated. We introduce Passive-Action Residual Flow Matching (PAR-FM), which generates a stochastic no-action trajectory and an action-dependent deviation from the same market history and initial noise. An action gate allows the response model to be updated while the passive generator stays fi...
+
+💡 The paper directly models limit order book dynamics and agent-responsive order flow simulation in ABIDES, addressing action-conditioned LOB trajectory generation and adaptation to new order sizes, which is core microstructure and HFT simulation research.
 
 ### [Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework](https://arxiv.org/abs/2612.12087)
 **Chun Hin Cheung, Guanqiao Feng, Shravanth Srinivas et al.** · q-fin.TR, cs.LG, q-fin.CP · 2026-12-07
@@ -181,12 +195,12 @@
 
 💡 The paper directly models event streams with Hawkes/phase-type point processes, applies them to LOBSTER order-book data and intraday price absorption around macro releases, and provides closed-form intensities/compensators relevant to HFT signal and microstructure modeling.
 
-### [Market Impact Estimation via Causal Foundation Models](https://arxiv.org/abs/2610.12537)
-**Dennis Thumm, Ying Chen** · cs.LG, cs.CE, q-fin.TR · 2026-10-08
+### [TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans](https://arxiv.org/abs/2612.26164)
+**Anubhav Pandey** · q-fin.ST, cs.LG, q-fin.RM · 2026-12-16
 
-> When a trader executes a large order, the relevant question is not \emph{what will the price be?} but \emph{what would the price have been had I not traded?} Market impact is thus a causal quantity, yet classical models (Almgren--Chriss, propagators) regress price on flow, which is biased whenever informed flow moves prices through information as well as trading. We present a proof-of-concept \emp...
+> Continuous-time state-space models such as TickSSM v2 learn compact representations from raw asynchronous trade streams with O(1) per-tick inference, but still need a separate downstream probe for each horizon. TickSSM 3 is a 3.54M-parameter continuous-time order-flow model (width 216, six selective layers, 192 KB constant streaming state). It adds a 16-dimensional causal microstructure stream wit...
 
-💡 It directly models market impact and metaorder execution via causal estimation on limit-order-book data (ABIDES, Nasdaq, crypto perps), addressing price impact, order flow confounding, and counterfactual execution—core microstructure/HFT concerns.
+💡 The paper directly models continuous-time order flow from raw asynchronous trade streams with O(1) per-tick inference, multi-horizon forecasts of order-flow imbalance, realized volatility, and jump probability at 5s–15min horizons, plus strategy-coupling markouts—core HFT and microstructure territory.
 
 ### [TensorLOB: Structure-Preserving Tensor Learning for Limit Order Book Forecasting](https://arxiv.org/abs/2611.02866)
 **Yuxuan Gu, Danilo Mandic** · cs.LG, q-fin.ST · 2026-11-02
@@ -210,6 +224,13 @@
 💡 The paper directly models high-frequency crypto limit order books using marked Hawkes processes, squarely addressing LOB modeling and microstructure dynamics at tick scale.
 
 ## 📌 Relevant (4/5)
+
+### [Market Making and Informed Trading: Leakage of Information and Adverse Selection](https://arxiv.org/abs/2612.18365)
+**Álvaro Cartea, Adrien Mathieu, Leandro Sánchez-Betancourt** · q-fin.TR · 2026-12-11
+
+> We characterize the equilibrium between an informed trader and a monopolist market maker who cannot distinguish informed orders from the orders of price-sensitive uninformed traders. The informed trader has private information about the drift of the asset's fundamental value, which we call the signal, and responds optimally to the quotes. The market maker anticipates this response when she sets he...
+
+💡 Theoretical market microstructure model of market making, adverse selection, informed trading, and quote skewing that directly addresses core HFT/market-making concerns, though it is stylized theory rather than empirical tick-data work.
 
 ### [The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets](https://arxiv.org/abs/2612.05866)
 **Yiyao Yang** · stat.AP, q-fin.TR · 2026-12-03
@@ -312,7 +333,7 @@
 ### [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517)
 **Hongjian Shi, Daojing Zhai** · q-fin.TR, q-fin.CP · 2026-10-16
 
-> We develop a framework to identify and quantify arbitrage across logically related prediction-market contracts. We prove that prices outside the convex hull of admissible payoff vectors admit arbitrage and identify optimal arbitrage portfolios through integer programming. Using venue metadata and semantic analysis of resolution criteria, we recover 1.9 million logical relations and compile them in...
+> We develop a framework to identify arbitrage opportunities across logically related prediction-market contracts. We prove that prices outside the convex hull of admissible payoff vectors admit arbitrage and identify optimal arbitrage portfolios through integer programming. Using venue metadata and semantic analysis of resolution criteria, we recover 1.9 million logical relations and compile them i...
 
 💡 It analyzes arbitrage across logically related contracts using full-depth order book replay and execution against resting orders, which is directly relevant to microstructure and cross-venue arbitrage, though it focuses on prediction markets rather than classic HFT signals like order book imbalance or latency.
 
@@ -323,26 +344,12 @@
 
 💡 It directly addresses intraday equity system implementation defects (data feeds, timestamp handling, order sizing, config-to-execution gaps) that are core to live-vs-backtest fidelity in HFT/microstructure research, though it lacks explicit LOB/imbalance/impact modeling.
 
-### [Diffusive Market Impact: A Consistent Microfoundation](https://arxiv.org/abs/2610.11691)
-**Julius F. Bonart** · q-fin.TR, q-fin.MF · 2026-10-08
+### [PEG-Bench: Auditing Predictive Rankings Against Post-Cost Performance](https://arxiv.org/abs/2612.23048)
+**Ke Wang, Yangyang Liang** · q-fin.TR, cs.LG · 2026-10-13
 
-> Structural price diffusivity explains many empirical regularities of market impact including the ``square-root law'' and its crossover to a linear regime for low trading rates \citep{bonart2026diffusive}. One of its central predictions is that an information-neutral trading strategy generates a diffusive impact state. We microfound this result in an economy with a trader and many arbitrageurs who ...
+> Forecasting leaderboards rank predictive performance, but model selection for cost-bearing decisions also depends on how predictions become actions. We introduce PEG-Bench, a protocol that compares predictive rankings with post-cost proxy performance and evaluates action mappings while holding forecasts fixed. We study 90 days of cryptocurrency limit-order-book data from two assets and two venues,...
 
-💡 It provides a microfounded model of price impact and diffusive impact states with arbitrageurs, directly relevant to market impact models and order flow dynamics, though it is theoretical rather than tick-level empirical HFT work.
-
-### [On Bonart's interpretation of the Square-Root Impact Law](https://arxiv.org/abs/2610.10053)
-**J. -P. Bouchaud, I. Mastromatteo, B. Toth** · q-fin.TR, cond-mat.stat-mech · 2026-10-07
-
-> The square-root impact law (SRIL), $I = Yσ\sqrt{Q/V}$, bundles two facts that a single mechanism must explain at once: a shape (impact proportional to square-root of traded volume $Q$) and an amplitude ($Y=O(1)$, independent of the participation rate $\varphi$). Bonart has recently proposed an elegant solution: if realized and counterfactual prices are both diffusive, information-neutral impact mu...
-
-💡 The paper directly engages market impact models, metaorder execution, and propagator/transient impact dynamics central to microstructure and execution research, though it is theoretical rather than empirical HFT signal work.
-
-### [Modelling Regime Shifts in Continuous Intraday Electricity Markets with State-dependent Hawkes Processes](https://arxiv.org/abs/2610.08169)
-**Ayoub Jhabli, Tarek AlSkaif, Kwabena E. Bennin et al.** · q-fin.TR · 2026-10-06
-
-> The growing importance of intraday trading in Europe, driven by the increasing penetration of renewable energy sources, has led to higher volatility and periods of market stress. Understanding how order flow behaves under varying liquidity conditions requires models that adapt to the state of the market. This paper proposes a multivariate state-dependent Hawkes process to model the flow of orders ...
-
-💡 It models intraday order flow with state-dependent Hawkes processes conditioned on LOB spread, volume, and volatility regimes, directly engaging microstructure dynamics though focused on electricity markets rather than equities/HFT latency.
+💡 It uses 1-second crypto limit-order-book data to evaluate forecast-to-action mappings, turnover, and transaction-cost-adjusted performance, directly engaging execution and post-cost microstructure concerns.
 
 ### [Model Order Selection for Overparameterized Hidden Markov Models](https://arxiv.org/abs/2611.38469)
 **Ghaleb Khalil, Tim Leung** · stat.ML, cs.LG, math.ST · 2026-11-28
@@ -379,13 +386,6 @@
 
 💡 It uses high-frequency equity/options feeds, intraday activity clocks, and IV surface forecasting with sequence models, touching microstructure-relevant timescales though focused on volatility surface construction rather than core LOB/HFT signals.
 
-### [Common Signals, Spurious Cross-Excitation, and Identification in Multivariate Hawkes Processes](https://arxiv.org/abs/2610.19428)
-**Jiwon Jung, Kiseop Lee** · stat.ME, q-fin.ST · 2026-10-14
-
-> Multivariate Hawkes models are widely used to measure endogenous interactions in event data, but latent common signals can generate apparent excitation even without structural interaction. We characterize the resulting linear projection and construct stable, nonnegative Hawkes processes that share the mean intensity and Bartlett spectrum of common-signal models despite having different excitation ...
-
-💡 It develops identification and estimation theory for multivariate Hawkes processes—the core statistical tool for modeling self- and cross-excitation in high-frequency trade/order-flow event data—with a crypto transaction application, though it is methodological rather than directly about LOB dynamics or HFT signals.
-
 ### [Risk-Sensitive Reinforcement Learning for an Options Market Maker: An Empirical Study with Real S&P 500 Options](https://arxiv.org/abs/2611.10956)
 **Jacky Chen, Ing-Haw Cheng, John Hull et al.** · q-fin.RM, cs.LG, q-fin.CP · 2026-11-07
 
@@ -393,19 +393,19 @@
 
 💡 It studies an options market maker hedging inventory risk with RL on real intraday-ish option data, touching market making, price impact/frictions, and risk management, though it focuses on hedging policy rather than LOB dynamics or HFT signals.
 
+### [Back-running in the continuous-time Kyle-Back model: equilibrium breakdown and recovery](https://arxiv.org/abs/2612.18024)
+**Shuoqing Deng, Xihao He, Zhichao Luo et al.** · q-fin.MF, math.OC · 2026-12-11
+
+> We study a Kyle--Back model with an additional back-runner who privately observes a noisy signal of the informed trader's orders. This problem was initiated by (Yang and Zhu 2020) in the two-period discrete-time framework. In this paper, we generalize the model to a continuous-time context, and show that the direct continuous-time extension admits no classical linear-Gaussian equilibrium, however ...
+
+💡 Continuous-time Kyle-Back insider trading model with back-running directly addresses informed order flow, strategic trading, and market microstructure theory relevant to HFT front/back-running dynamics.
+
 ### [BATTLE: Belief-Augmented Two-Timescale Learning Algorithm for General-Sum Stochastic Games and its Application in Algorithmic Collusion](https://arxiv.org/abs/2612.07868)
 **Nan Chen, Yumin Xu, Ruixun Zhang et al.** · q-fin.MF · 2026-12-04
 
 > We propose a belief-augmented two-timescale learning (BATTLE) algorithm for general-sum multi-agent reinforcement learning. Rather than solving a Nash equilibrium each episode as in the traditional Nash Q-learning, our approach combines a perturbed best-response rule, a fictitious-play belief estimator that requires observing only rivals' actions, and a two-timescale schedule that updates Q-values...
 
 💡 It models multi-agent RL for algorithmic market making with adverse selection and quote dynamics, directly touching market making and collusion in limit order markets, though it lacks tick-level LOB or HFT signal specifics.
-
-### [Mean Field Games of Optimal Trading with an SPDE Model of the Limit Order Book](https://arxiv.org/abs/2610.38988)
-**Hanchao Liu, Dena Firoozi** · q-fin.MF · 2026-10-28
-
-> We develop a mean field game (MFG) model for optimal trading in which the interaction among traders is mediated by the dynamics of the limit order book. The bid- and ask-side order densities are modeled as stochastic processes taking values in infinite-dimensional function spaces, and solve semilinear stochastic partial differential equations (SPDEs) with stochastic, time-varying order submission ...
-
-💡 It models limit order book dynamics with order flow, price impact, and strategic trading via mean field games, directly engaging microstructure themes though at a theoretical/aggregate rather than empirical tick-data level.
 
 ### [Generalised Market Impact for Equities and Derivatives](https://arxiv.org/abs/2611.37685)
 **Bernhard K Meister** · q-fin.PM · 2026-11-27
@@ -423,4 +423,4 @@
 
 
 ---
-_Generated: 2026-12-13 00:03_
+_Generated: 2026-12-20 00:03_
