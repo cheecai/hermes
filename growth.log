@@ -1,4 +1,4 @@
-# Growth Log — 2026-12-20 22:00 HKT
+# Growth Log — 2026-12-20 22:01 HKT
 
 ## File set unchanged
 
@@ -20,4 +20,43 @@
 ## Edited (tracked)
    M growth.log
    M hft/quant/paper_digest.md
+
+## Weekly changes
+
+### hft/quant/paper_digest.md — arXiv HFT monitor refresh (2026-12-13 → 2026-12-20)
+  - Totals: 59 → 59 papers; Highly Relevant 29 → 31; Pinned 30 → 28
+  - New in "Highly Relevant":
+      · Probabilistic mid-price forecasting with relative order book representations (2612.21695)
+      · Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation (2612.19711)
+  - New in "Relevant":
+      · Market Making and Informed Trading: Leakage of Information and Adverse Selection (2612.18365)
+      · PEG-Bench: Auditing Predictive Rankings Against Post-Cost Performance (2612.23048)
+      · Back-running in the continuous-time Kyle-Back model: equilibrium breakdown and recovery (2612.18024)
+  - Promoted to "Highly Relevant":
+      · TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans (2612.26164)
+  - Dropped from the tracked set:
+      · Market Impact Estimation via Causal Foundation Models (2610.12537)
+      · Diffusive Market Impact: A Consistent Microfoundation (2610.11691)
+      · On Bonart's interpretation of the Square-Root Impact Law (2610.10053)
+      · Modelling Regime Shifts in Continuous Intraday Electricity Markets with State-dependent Hawkes Processes (2610.08169)
+      · Common Signals, Spurious Cross-Excitation, and Identification in Multivariate Hawkes Processes (2610.19428)
+      · Mean Field Games of Optimal Trading with an SPDE Model of the Limit Order Book (2610.38988)
+
+### File set / skills / memory
+  - No files added or removed (171 tracked files, unchanged)
+  - 92 skills tracked, unchanged
+  - memory.md 41 lines, user-profile.md 20 lines — unchanged
+  - Secret screen: clean (171 candidate files scanned)
+
+### Cron jobs
+  - 5 jobs tracked; hermes_weekly_backup still shows last_status=error from the
+    2026-12-13 run (HTTP 429 token-plan rate limit) — cron/jobs.json is a
+    snapshot and had not been refreshed by a newer successful run.
+
+### Security incident follow-up (2026-12-13 leak)
+  - Git side unchanged since the history rewrite: no vless/vmess/trojan/ss/hy2/tuic
+    URI, no ghp_/sk-/AKIA/xox token, no PEM key, no Telegram token reachable
+    from master or from this week's commit.
+  - Still outstanding server-side: rotate the proxy node UUID + Reality keypair
+    and the Telegram bot token (rotation cannot be done from git).
 
